@@ -1,0 +1,5 @@
+.metadata/
+Servers/
+bin/
+target/
+*.log
